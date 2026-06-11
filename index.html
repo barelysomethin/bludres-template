@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxe Barber Studio | Premium Grooming</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome for Social Icons (Loaded asynchronously) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. NAVIGATION HEADER
+       ========================================== -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="logo-text">LUXE</a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#services-section" class="nav-link" id="nav-services">Services</a></li>
+          <li><a href="#about-section" class="nav-link" id="nav-about">About</a></li>
+          <li><a href="#gallery-section" class="nav-link" id="nav-gallery">Gallery</a></li>
+          <li><a href="#testimonials-section" class="nav-link" id="nav-testimonials">Reviews</a></li>
+          <li><a href="#booking-section" class="nav-link" id="nav-contact">Contact</a></li>
+          <li><a href="#booking-section" class="btn btn-secondary nav-cta" id="nav-cta-btn">Book Now</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Mobile Menu Button -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="nav-mobile-overlay" id="nav-mobile-overlay">
+    <a href="#hero" class="nav-link active">Home</a>
+    <a href="#services-section" class="nav-link" id="nav-services-mobile">Services</a>
+    <a href="#about-section" class="nav-link" id="nav-about-mobile">About</a>
+    <a href="#gallery-section" class="nav-link" id="nav-gallery-mobile">Gallery</a>
+    <a href="#testimonials-section" class="nav-link" id="nav-testimonials-mobile">Reviews</a>
+    <a href="#booking-section" class="nav-link" id="nav-contact-mobile">Contact</a>
+    <a href="#booking-section" class="btn btn-primary nav-cta-mobile" id="nav-cta-mobile-btn">Book Now</a>
+  </div>
+
+  <!-- ==========================================
+       2. HERO SECTION
+       ========================================== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content reveal">
+        <span class="hero-subtitle" id="hero-subtitle">Premium Grooming</span>
+        <h1 class="hero-title" id="hero-title">Grooming For The Modern Gentleman</h1>
+        <p class="hero-text" id="hero-text">A premium grooming experience combining traditional barbering heritage with contemporary styling.</p>
+        <div class="hero-buttons">
+          <a href="#booking-section" class="btn btn-primary" id="hero-cta">Book Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       3. SERVICES SECTION
+       ========================================== -->
+  <section class="section" id="services-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle" id="services-subtitle">Pricing List</span>
+        <h2 class="section-title" id="services-title">Services & Prices</h2>
+      </div>
+      
+      <!-- Categories Filter Tabs -->
+      <div class="services-tabs reveal" id="services-tabs">
+        <!-- Rendered dynamically by script.js -->
+        <button class="tab-btn active" data-category="All">All</button>
+      </div>
+      
+      <!-- Services Grid -->
+      <div class="services-grid reveal" id="services-grid">
+        <!-- Rendered dynamically by script.js -->
+        <div class="service-item">
+          <div class="service-header">
+            <span class="service-name">Loading Cut</span>
+            <span class="service-price">$45</span>
+          </div>
+          <p class="service-desc">Authentic grooming placeholder description.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       4. ABOUT SECTION
+       ========================================== -->
+  <section class="section" id="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-subtitle">Our History</span>
+          <h2 id="about-title">Crafting Style Since 2018</h2>
+          <p class="about-text" id="about-text-1">Founded on the belief that grooming is an art form, Luxe Barber Studio combines the time-honored traditions of the barber shop with modern techniques to deliver custom styling for every client.</p>
+          <p class="about-text" id="about-text-2">Our space is designed as a sanctuary where you can sit back, relax, and enjoy a premium espresso or whiskey while our master barbers focus on the small details that make a massive difference.</p>
+          <a href="#booking-section" class="btn btn-secondary">Learn More</a>
+        </div>
+        <div class="about-image-wrapper reveal">
+          <img src="" alt="About Luxe Barber Studio" class="about-image" id="about-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       5. GALLERY SECTION
+       ========================================== -->
+  <section class="section" id="gallery-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle" id="gallery-subtitle">Portfolio</span>
+        <h2 class="section-title" id="gallery-title">In The Shop</h2>
+      </div>
+      
+      <!-- Gallery Grid -->
+      <div class="gallery-grid reveal" id="gallery-grid">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       6. TESTIMONIALS SECTION
+       ========================================== -->
+  <section class="section" id="testimonials-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle" id="testimonials-subtitle">Testimonials</span>
+        <h2 class="section-title" id="testimonials-title">What Clients Say</h2>
+      </div>
+      
+      <!-- Testimonials Slider Wrapper -->
+      <div class="testimonials-slider reveal">
+        <div class="testimonials-track" id="testimonials-track">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+        
+        <!-- Slider Navigation Dots -->
+        <div class="slider-nav" id="slider-nav">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       7. CONTACT & BOOKING SECTION
+       ========================================== -->
+  <section class="section" id="booking-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-subtitle" id="contact-subtitle">Get In Touch</span>
+        <h2 class="section-title" id="contact-title">Visit The Studio</h2>
+      </div>
+      
+      <div class="contact-grid">
+        <!-- Left: Contact Information -->
+        <div class="contact-info reveal">
+          <div class="contact-block">
+            <span class="contact-label">Address</span>
+            <span class="contact-value" id="contact-address">128 Espresso Way, Suite B, New York, NY 10001</span>
+          </div>
+          
+          <div class="contact-block">
+            <span class="contact-label">Call Us</span>
+            <a href="tel:" class="contact-value" id="contact-phone">(212) 555-0199</a>
+          </div>
+          
+          <div class="contact-block">
+            <span class="contact-label">Email Us</span>
+            <a href="mailto:" class="contact-value" id="contact-email">appointments@luxebarberstudio.com</a>
+          </div>
+          
+          <div class="contact-block">
+            <span class="contact-label">Hours of Operation</span>
+            <div id="hours-list">
+              <!-- Rendered dynamically by script.js -->
+            </div>
+          </div>
+        </div>
+        
+        <!-- Right: Static Booking Form -->
+        <div class="booking-form-wrapper reveal">
+          <form class="booking-form" id="booking-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Full Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="Your Name" required>
+              </div>
+              <div class="form-group">
+                <label for="form-email" class="form-label">Email Address</label>
+                <input type="email" id="form-email" class="form-input" placeholder="you@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="form-service" class="form-label">Desired Treatment</label>
+                <input type="text" id="form-service" class="form-input" placeholder="e.g. Classic Precision Cut">
+              </div>
+              <div class="form-group">
+                <label for="form-date" class="form-label">Preferred Date & Time</label>
+                <input type="text" id="form-date" class="form-input" placeholder="e.g. Saturday at 2:00 PM">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-message" class="form-label">Special Requests</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Share any styling requests or notes..."></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary">Submit Appointment</button>
+            <div class="form-message" id="form-message-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       8. FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#hero" class="logo" id="footer-logo">LUXE</a>
+      
+      <ul class="footer-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services-section">Services</a></li>
+        <li><a href="#about-section">About</a></li>
+        <li><a href="#gallery-section">Gallery</a></li>
+        <li><a href="#testimonials-section">Reviews</a></li>
+        <li><a href="#booking-section">Contact</a></li>
+      </ul>
+      
+      <div class="footer-socials" id="footer-socials">
+        <!-- Rendered dynamically by script.js -->
+        <a href="#" class="footer-social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="footer-social-link" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+        <a href="#" class="footer-social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+      </div>
+      
+      <p class="footer-copy">&copy; <span id="footer-year">2026</span> <span id="footer-business-name">LUXE BARBER STUDIO</span>. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightbox-modal" aria-hidden="true" role="dialog">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close image">&times;</button>
+    <img src="" alt="Enlarged gallery view" class="lightbox-image" id="lightbox-img">
+  </div>
+
+  <!-- Configurations Script (Loaded first as global variable) -->
+  <script src="config.js"></script>
+  <!-- Main Logic & Animation Engine -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <rect width="100%" height="100%" fill="#2b201c"/>
+  <rect x="15" y="15" width="570" height="570" fill="none" stroke="#c8a27b" stroke-width="1" opacity="0.2"/>
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="'Syne', sans-serif" font-size="28" fill="#fefcfa" opacity="0.5">LUXE STYLING</text>
+</svg>
